@@ -9,4 +9,4 @@ Run:
 This should create the plugin zip file.
 
 
-To clean cache - use Transients plugin.
+To clean cache and make the changes from Staging appear in the Plugin - use Transients plugin to delete the Transients (tiob_sites)
