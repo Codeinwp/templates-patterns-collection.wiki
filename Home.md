@@ -6,4 +6,7 @@ Run:
 - yarn run build
 - yarn run dist
 
-This should create the plugin zip file
+This should create the plugin zip file.
+
+
+To clean cache - use Transients plugin.
